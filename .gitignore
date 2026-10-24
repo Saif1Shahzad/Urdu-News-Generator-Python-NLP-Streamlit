@@ -1,0 +1,23 @@
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Notebook and tooling caches
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Local secrets and machine-specific configuration
+!.env.example
+.streamlit/secrets.toml
+.idea/
+Thumbs.db
+.DS_Store
+
+# Local logs
+*.log
+config.bat
+node_modules
